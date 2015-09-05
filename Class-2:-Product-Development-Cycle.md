@@ -3,6 +3,9 @@
 * Product Development Cycle
 * Product Development Process
 
+##Class Slides
+* [Class Slides](https://github.com/idrmiller/PDM7/blob/master/slides/Class%202%20-Product%20Dev%20Cycle.pdf)
+
 ##Homework:
 * **Activity (1):**Provide a writeup of your 30sec project idea in the SLACK tool under #assignment.
 * **Activity (2):** Discuss your project idea with (5) people
