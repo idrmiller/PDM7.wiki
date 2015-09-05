@@ -4,7 +4,10 @@
 * Finding Product/Market fit
 * Minimal viable products (what they are and not)
 
-####Homework
+##Class Slides
+* [Class Slides](https://github.com/idrmiller/PDM7/blob/master/slides/Class%203%20-%20Testing%20%26%20Validating%20MVP.pdf)
+
+##Homework
 * **Activity (1):** Create an experiment to test your idea
   * Write out the following:
     * What is the problem you are solving?
