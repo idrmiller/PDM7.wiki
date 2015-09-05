@@ -3,6 +3,9 @@
 * Competitive analysis (feature or business)
 * Market sizing
 
+###Class Slides
+* [Class Slides](https://github.com/idrmiller/PDM7/blob/master/slides/Class%206%20-%20Market%20Research.pdf)
+
 ###Homework
 * Conduct a competitive analysis for your product
   * Use SWOT or Competition Analysis spreadsheet to assess competition and strengths of your product/business
