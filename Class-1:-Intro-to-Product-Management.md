@@ -1,13 +1,14 @@
-##Unit 1: Product Managment Fundementals
-
-###Class 1: Introduction to Product Management
+#Class 1: Introduction to Product Management
 * Welcome from General Assembly staff
 * Class overview
 * Introduction to product management
 * Discuss the end of course project
 * Wrap up: Slack tour, Github overview, submission forms
 
-####Homework:
+##Slides:
+* [Class 1 Slides](https://github.com/idrmiller/PDM7/blob/master/slides/Class%201%20-%20Intro%20to%20PM.pdf)
+
+##Homework:
 * Reading:
   * [Good Product Manager/ Bad Product Manager](http://benhorowitz.files.wordpress.com/2010/05/good-product-manager.pdf)
   * [Product Management @ Microsoft](http://blogs.msdn.com/b/techtalk/archive/2005/12/16/504872.aspx)
