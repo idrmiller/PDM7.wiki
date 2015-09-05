@@ -12,6 +12,15 @@ _[David R. Miller] (https://www.linkedin.com/in/drmiller80)_ <br>
 **Office Hours:** 5:30pm - 6:30pm (class nights)<br>
 **Method of Communication:** Slack (preferred) or email (idrmiller360@gmail.com)
 
+###Class Content Pages
+
+* [Class 1: Located Here](https://github.com/idrmiller/PDM7/wiki/Class-1:-Intro-to-Product-Management)
+* [Class 2: Located Here](https://github.com/idrmiller/PDM7/wiki/Class-2:-Product-Development-Cycle)
+* [Class 3: Located Here](https://github.com/idrmiller/PDM7/wiki/Class-3:-Testing-&-Validating-Your-Idea)
+* [Class 4: Located Here](https://github.com/idrmiller/PDM7/wiki/Class-4:-Customer-Development)
+* [Class 5: Located Here](https://github.com/idrmiller/PDM7/wiki/Class-5:-Business-Model-Design)
+* [Class 6: Located Here](https://github.com/idrmiller/PDM7/wiki/Class-6:-Market-Research)
+
 ### Welcome to Product Management 10-Week Course
 This course is designed to take the student through the full life cycle of product development and management. Product Management (PM) is a multi-disciplinary role that requires business skills (marketing, finance, business model etc.), technical understanding (the level of technical aptitude varies based on industry, sector, and role for the PM), deep knowledge of the user/customer (this concept is more holistic nature and references knowledge from UX/UI, persona development, user interviews, etc.).
 
@@ -27,16 +36,6 @@ This Product Management course will provide the skills:
 
 <br>
 <br>
-<br>
-
-##Class Pages
-
-* [Class 1: Located Here](https://github.com/idrmiller/PDM7/wiki/Class-1:-Intro-to-Product-Management)
-* [Class 2: Located Here](https://github.com/idrmiller/PDM7/wiki/Class-2:-Product-Development-Cycle)
-* [Class 3: Located Here](https://github.com/idrmiller/PDM7/wiki/Class-3:-Testing-&-Validating-Your-Idea)
-* [Class 4: Located Here](https://github.com/idrmiller/PDM7/wiki/Class-4:-Customer-Development)
-* [Class 5: Located Here](https://github.com/idrmiller/PDM7/wiki/Class-5:-Business-Model-Design)
-* [Class 6: Located Here](https://github.com/idrmiller/PDM7/wiki/Class-6:-Market-Research)
 
 <!--
 ### Reading Material
