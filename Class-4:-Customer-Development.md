@@ -3,6 +3,9 @@
 * Finding Your Customer
 * Interviewing Users
 
+##Class Slides
+* [Class Slides](https://github.com/idrmiller/PDM7/blob/master/slides/Class%204%20-%20Customer%20Development.pdf)
+
 ###Homework:
 * Activity:
   *  Now that you have some basic knowledge on Customer Development, begin speaking with potential users in the market for your product. Over the course of the class, you should aim to speak with 20 different people (~ 2 per week). Keep thorough notes and prepare to discuss your findings throughout the course of the class.
