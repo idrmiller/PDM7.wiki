@@ -1,4 +1,4 @@
-# PDM7 Course Repository
+# PDM7 Course Home Page
 
 Course materials for [General Assembly's Product Managment course](https://generalassemb.ly/education/product-management/washington-dc) in Washington, DC starting 08/17/2015 - 10/26/2015.
 
@@ -51,58 +51,6 @@ Monday | Wednesday
  10/19: Presenting your Product | 10/21: _**Final Presentations**_
 10/26: _**Final Presentations**_ | 10/28: Moving forward on your PM Path _**Last Class**_
 
-### First things First
-* **Pick a project idea** for the class. This essay by Paul Graham, ["How to Get Startup Ideas"](http://paulgraham.com/startupideas.html) will help. 
-* Once you receive an email invitation from Slack, join our "gadcpdm7" team and add your photo.
-* Review course dates and advise instructors of planned missed days. (No more than 2 absentees for the course)
-* Create an account on the [Github] (https://github.com) website. This will allow you to stay up to-date on the added course documentation that the instructors will post on the [Github PDM7 Repository] (https://github.com/idrmiller/PDM7).
-* Review course outline and get ready for the grand adventure of product management. 
-
-### General Information
-- Homework will be focused on the required deliverables for the students final assignment
-- Instructors will encourage peer review of homework, (method TBD)
-- Feedback will be provide through Slack, in-class discussions, peer reviews, office hours, and one-on-one sceduled discussions.
-- Reading assignments will be assigned each week or for each class.
-- Following agile methods, we will select a student at the beggining of the class to conduct a 5 minute stand-up to provide updates on their projects  Success, Roadblocks,  Lessons Learned, and Next steps.
-- The last 5 minutes of class will be dedicated to students completing the [Instructor Class Feedback Form](http://bit.ly/1J95D6p).
-
-### PM Tool Kit
-We will provide various tools that are in the PM's tool kit. This tool set will assist your efforts towards your final project.
-
-* **Survey's & Forms:**
-  - Free: [Google forms](https://www.google.com/forms/about/)
-  - Free: Limited --- [Survey Monkey](https://www.surveymonkey.com/)
-  - Free: Limited --- [Typeform](http://www.typeform.com/)
-  
-* **Wireframing tool:**
- - Free: [Google Slides](https://www.google.com/slides/about/)
- - Free: [Framebox](http://framebox.org/)
- - Free: Mac computers: [Keynote](https://www.apple.com/mac/keynote/)
- - Trial: Free for (30) days.[Balsamiq](https://balsamiq.com/products/mockups/)
- - Trial: Mac computers: [Sketch](http://bohemiancoding.com/sketch/) **---"Very Popular in the design community"**
- 
-* **Idea Testing**
-  - Free: [LaunchRock](https://www.launchrock.com/)
-  - Trial: Landing Pages & A/B Testing [Unbounce](http://unbounce.com/)
-  - Minimal Cost: [Amazon Mechanical Turk](https://www.mturk.com/mturk/welcome)
-
-<!--
-- ** Technical **
-  - Intro to HTML:
-  - Intro to Javascript:
-
-- ** Financial **
-  - Financial Modeling Example
-  
-- ** Project Management **
-  - 
--->
-### Submission Forms
-* [Instructor Class Feedback Form] (http://bit.ly/1J95D6p)
-* [GA Class Exit Form] (HTTP://GA.CO/PDMTICKET)
-* Homework and project submissions
-<br>
-<br>
 
 
 ##Unit 1: Product Managment Fundementals
