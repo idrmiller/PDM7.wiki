@@ -3,6 +3,9 @@
 * Lean Business Model Canvas
 * Common Business Models
 
+##Class Slides
+* [Class Slides](https://github.com/idrmiller/PDM7/blob/master/slides/Class%205%20-%20Business%20Model%20Design.pdf)
+
 ##Homework
 * Attempt to fill out the traditional and lean canvases for your product. Ask yourself:
   * What truly is my unfair advantage? If I don't have one now, how do I acquire one?
