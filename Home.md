@@ -46,6 +46,8 @@ This Product Management course will provide the skills:
 
 ___
 ### Quotes
+[Stuff for Market Research](https://medium.com/@noah_weiss/50-articles-and-books-that-will-make-you-a-great-product-manager-aad5babee2f7)
+
 “Keep the focus on minimal product. More on this later, but your job as product manager is not to define the ultimate product, it’s to define the smallest possible product that will meet your goals.” 
 ― Marty Cagan, Inspired: How To Create Products Customers Love
 * [Marty Cagan Quotes](https://www.goodreads.com/author/quotes/1405323.Marty_Cagan)
