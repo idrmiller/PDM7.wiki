@@ -14,3 +14,7 @@
 ###Reading
 * [Write a Great User Story](https://help.rallydev.com/writing-great-user-story) - A great explanation of user stories, including the INVEST rule
 * [5 Common Mistakes We Make Writing User Stories](https://www.scrumalliance.org/community/articles/2011/august/5-common-mistakes-we-make-writing-user-stories)
+
+| |Quotes by Industry Influencers  |
+---|---
+![Image of Reid Hoffman](https://github.com/idrmiller/PDM7/blob/master/imgs/RH_Photo.jpg) | _“If you are not embarrassed by the first version of your product, you’ve launched too late.”  **― Reid Hoffman, Founder of LinkedIn**_ 
