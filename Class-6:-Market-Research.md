@@ -19,6 +19,9 @@
   * [Competitive Profile Matrix](http://www.strategicmanagementinsight.com/tools/competitive-profile-matrix-cpm.html) - Provides a more technical deep dive for those of you looking for a bit more on competitive analysis techniques.
   * [Market Sizing](http://ultralightstartups.com/wp-content/uploads/2012/04/Steve-Blank-Market-Sizing.pdf) -- great read to get the full scope of market sizing and how it relates to the business model canvas.
 
+* EXTRA
+  * [Open Gov - Class at GA](https://generalassemb.ly/education/open-gov-101)
+  * [Open Gov Data](https://open.whitehouse.gov)
 
 | |Quotes by Industry Influencers  |
 ---|---
