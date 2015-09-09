@@ -1,7 +1,10 @@
-#Class 7: Personas and Empathy Maps   
+##Class 7: Personas and Empathy Maps   
 * Refresh on Interviews
 * Creating User Personas
 * Empathy Maps
+
+###Class Slides
+* [Class Slides](https://github.com/idrmiller/PDM7/blob/master/slides/Class%207%20-%20Personas%20and%20Empathy%20Maps.pdf)
 
 ###Homework
 * Begin translating your user interviews into structured personas.
