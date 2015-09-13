@@ -16,8 +16,9 @@
 * [5 Common Mistakes We Make Writing User Stories](https://www.scrumalliance.org/community/articles/2011/august/5-common-mistakes-we-make-writing-user-stories)
 
 ###Extra
-*[How to Make a Journey Map](http://uxmastery.com/how-to-create-a-customer-journey-map/)
-*[A bit more about Journey Maps](http://blog.hypeinnovation.com/customer-journey-mapping-an-introduction-part-1)
+* [How to Make a Journey Map](http://uxmastery.com/how-to-create-a-customer-journey-map/)
+* [A bit more about Journey Maps](http://blog.hypeinnovation.com/customer-journey-mapping-an-introduction-part-1)
+</br>
 
 | |Quotes by Industry Influencers  |
 ---|---
