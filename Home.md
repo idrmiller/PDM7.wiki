@@ -21,7 +21,7 @@ _[David R. Miller] (https://www.linkedin.com/in/drmiller80)_ <br>
 * [Class 5: Business Model Design](https://github.com/idrmiller/PDM7/wiki/Class-5:-Business-Model-Design)
 * [Class 6: Market Research](https://github.com/idrmiller/PDM7/wiki/Class-6:-Market-Research)
 * [Class 7: Personas and Empathy Maps](https://github.com/idrmiller/PDM7/wiki/Class-7:-Personas-and-Empathy-Maps)
-* [Class 8: Features and User Stories](https://github.com/idrmiller/PDM7/wiki/)
+* [Class 8: Features and User Stories](https://github.com/idrmiller/PDM7/wiki/Class-8:-Features-and-User-Stories)
 
 
 ### Welcome to Product Management 10-Week Course
