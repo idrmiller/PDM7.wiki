@@ -12,6 +12,11 @@ _[David R. Miller] (https://www.linkedin.com/in/drmiller80)_ <br>
 **Office Hours:** 5:30pm - 6:30pm (class nights)<br>
 **Method of Communication:** Slack (preferred) or email (idrmiller360@gmail.com)
 
+###General Information
+* [Getting Started Info](https://github.com/idrmiller/PDM7/wiki/1.-Getting-Started-Info)
+* [Class Schedule](https://github.com/idrmiller/PDM7/wiki/2.-PDM7-Class-Schedule)
+* [Product Managers Toolkit](https://github.com/idrmiller/PDM7/wiki/3.-PM-Tool-Kit)
+
 ###Class Content Pages
 
 * [Class 1: Into to PM](https://github.com/idrmiller/PDM7/wiki/Class-1:-Intro-to-Product-Management)
