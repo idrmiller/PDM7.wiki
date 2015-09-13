@@ -8,6 +8,7 @@
 
 ###Homework
 * Create user stories for your product
+* Job Stories - Jobs to be Done
 * Prioritize your stories into the top 3
 * Work on your mid-term!
 
@@ -21,6 +22,8 @@
 ###Extra
 * Book Recommendation: [Innovators Dilemma](http://www.amazon.com/The-Innovators-Dilemma-Technologies-Management/dp/142219602X/ref=pd_sim_14_4?ie=UTF8&refRID=0XN686DEMSGCXX1MDQ1M&dpSrc=sims&preST=_AC_UL320_SR206%2C320_)
 * Video on Innovators Dilemma: [Video by Author](https://www.youtube.com/watch?v=RQSG_d0mmf0)
+* Further Reading: [Harvard Business Review (HBR): Jobs to Be Done](http://hbswk.hbs.edu/item/5170.html)
+* Further Listening: [Ash Maurya on Jobs to be done](http://jobstobedone.org/radio/ash-maurya/)
 
 | |Quotes by Industry Influencers  |
 ---|---
