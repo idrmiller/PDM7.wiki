@@ -1,6 +1,7 @@
 ##Class 8: Features and User Stories
 * Translating Needs
 * User Stories
+* Job Stories
 * Prioritization
 
 ###Class Slides
