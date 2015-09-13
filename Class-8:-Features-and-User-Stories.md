@@ -4,7 +4,7 @@
 * Prioritization
 
 ###Class Slides
-* [Class Slides]()
+* [Class Slides](https://github.com/idrmiller/PDM7/blob/master/slides/Class%208%20-%20Features%20and%20User%20Stories.pdf)
 
 ###Homework
 * Create user stories for your product
@@ -37,5 +37,8 @@ http://blog.hypeinnovation.com/want-to-be-successful-at-innovation-start-explori
 http://hbswk.hbs.edu/item/6496.html
 http://www.christenseninstitute.org/key-concepts/jobs-to-be-done/
 https://medium.com/the-job-to-be-done/5-tips-for-writing-a-job-story-7c9092911fc9
+https://blog.intercom.io/using-job-stories-design-features-ui-ux/
+
+Wireframes Class: https://creativebeatle.files.wordpress.com/2010/12/elements_of_user_experience_design.jpg
 
 -->
