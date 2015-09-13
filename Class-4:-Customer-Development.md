@@ -18,3 +18,9 @@
 <br>
 <br>
 ___
+
+| |Quotes by Industry Influencers  |
+---|---
+![Image of Marty Cagan](https://github.com/idrmiller/PDM7/blob/master/imgs/MC_img.png) | _“Keep the focus on minimal product. More on this later, but your job as product manager is not to define the ultimate product, it’s to define the smallest possible product that will meet your goals.”  **― Marty Cagan, Inspired: How To Create Products Customers Love**_ 
+ 
+― 
