@@ -17,4 +17,4 @@
 
 | |Quotes by Industry Influencers  |
 ---|---
-![Image of Marty Cagan](https://github.com/idrmiller/PDM7/blob/master/imgs/RH_Photo.jpg) | _“A top 1% Product Manager knows how to get 80% of the value out of any feature or project with 20% of the effort.  They do so repeatedly, launching more and achieving compounding effectfs for the product or business.” </br> **― Ian McAllister, Amazon**_ 
+![Image of Ian McAllister](https://github.com/idrmiller/PDM7/blob/master/imgs/IM_Photo.jpg) | _“A top 1% Product Manager knows how to get 80% of the value out of any feature or project with 20% of the effort.  They do so repeatedly, launching more and achieving compounding effectfs for the product or business.” </br> **― Ian McAllister, Amazon**_ 
