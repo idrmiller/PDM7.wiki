@@ -4,7 +4,7 @@
 * Prioritization
 
 ###Class Slides
-* [Class Slides](https://github.com/idrmiller/PDM7/blob/master/slides/Class%207%20-%20Personas%20and%20Empathy%20Maps.pdf)
+* [Class Slides]()
 
 ###Homework
 * Create user stories for your product
@@ -12,8 +12,15 @@
 * Work on your mid-term!
 
 ###Reading
+* [Video on Job Stories](https://www.youtube.com/watch?v=f84LymEs67Y) - Great example from the author of Innovators Dilemma, Clayton M. Christensen 
+* [Job Stories Further Explained - Medium Post](https://medium.com/the-job-to-be-done/replacing-the-user-story-with-the-job-story-af7cdee10c27)
+* [Job Stories Further Explained - Intercom](https://blog.intercom.io/the-dribbblisation-of-design/) - This company gives a great breakdown of the future of designing solutions. We as product managers will be designing systems that 
 * [Prioritizing Product Features](http://www.quora.com/What-are-the-best-ways-to-prioritize-a-list-of-product-features) - Various real world examples & techniques of product prioritization.
 * [Prioritization Example - Pandora](http://firstround.com/review/This-Product-Prioritization-System-Nabbed-Pandora-More-Than-70-Million-Active-Monthly-Users-with-Just-40-Engineers/)
+
+###Extra
+* Book Recommendation: [Innovators Dilemma](http://www.amazon.com/The-Innovators-Dilemma-Technologies-Management/dp/142219602X/ref=pd_sim_14_4?ie=UTF8&refRID=0XN686DEMSGCXX1MDQ1M&dpSrc=sims&preST=_AC_UL320_SR206%2C320_)
+* Video on Innovators Dilemma: [Video by Author](https://www.youtube.com/watch?v=RQSG_d0mmf0)
 
 | |Quotes by Industry Influencers  |
 ---|---
