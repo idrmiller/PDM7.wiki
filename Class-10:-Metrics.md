@@ -17,4 +17,4 @@
 
 | |Quotes by Industry Influencers  |
 ---|---
-![Image of Ian McAllister](https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ2d3QpIJE_526eI0EzGhvhOirSt6P42KBfDW4ScE2-D7o17C6c_h2fVT0) | _““If we have data, let’s look at data. If all we have are opinions, let’s go with mine.”” </br> **― Jim Barksdale, CEO Netscape**_ 
+![Image of Ian McAllister](https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ2d3QpIJE_526eI0EzGhvhOirSt6P42KBfDW4ScE2-D7o17C6c_h2fVT0) | _“If we have data, let’s look at data. If all we have are opinions, let’s go with mine.” </br> **― Jim Barksdale, CEO Netscape**_ 
