@@ -11,9 +11,14 @@
 * What metrics will you use to evaluate your MVP?
 
 ###Reading
-* [KPIs and Metric Definition](http://www.productmanagerclub.com/2015/03/16/kpis-and-metric-defintion/)
-* [The One Metric That Matters](http://leananalyticsbook.com/one-metric-that-matters/)
-* [How Google Sets Goals - OKRs (Video)](https://youtu.be/mJB83EZtAjc)
+* [KPIs and Metric Definition](http://www.productmanagerclub.com/2015/03/16/kpis-and-metric-defintion/) - Quick product oriented on metrics and tracking performance.
+* [The One Metric That Matters](http://leananalyticsbook.com/one-metric-that-matters/) - A discussion of possible OMTM's based on different products and businesses.
+* [How Google Sets Goals - OKRs (Video)](https://youtu.be/mJB83EZtAjc) - 20 minutes video by Rick Klau (Google Ventures Partner) that explains how the company uses Objectives and Key Results to set goals and measure performance
+
+###Extra:
+* [Google Analytics Academy](https://analyticsacademy.withgoogle.com/explorer) - Free videos on Google Analytics to get started.
+* [Mixpanel](https://mixpanel.com/) - One of the preferred tracking tools for Mobile
+* [Stanford Introduction to SQL course (Free!)](https://lagunita.stanford.edu/courses/DB/SQL/SelfPaced/courseware/ch-sql/seq-vid-introduction_to_sql/) - Free class with slides and videos to help you learn SQL.
 
 | |Quotes by Industry Influencers  |
 ---|---
