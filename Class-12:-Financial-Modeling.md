@@ -24,8 +24,7 @@
 * [Google Analytics Academy](https://analyticsacademy.withgoogle.com/explorer) - Free videos on Google Analytics to get started.
 * [Mixpanel](https://mixpanel.com/) - One of the preferred tracking tools for Mobile
 * [Stanford Introduction to SQL course (Free!)](https://lagunita.stanford.edu/courses/DB/SQL/SelfPaced/courseware/ch-sql/seq-vid-introduction_to_sql/) - Free class with slides and videos to help you learn SQL.
-
+-->
 | |Quotes by Industry Influencers  |
 ---|---
 ![Image of Reid Hoffman](http://cdni.wired.co.uk/620x413/a_c/1_620x413_28.jpg) | _“If you're not embarrassed by your first product, you launched too late.” </br> **― Reid Hoffman, CEO LinkedIN**_ 
--->
