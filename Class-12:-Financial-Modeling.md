@@ -16,7 +16,7 @@
 
 ###Reading
 * [Startups, Throw Out Your Financial Models: The Argument For Lean Modeling](http://www.forbes.com/sites/jjcolao/2013/02/21/startups-throw-out-your-financial-models-the-argument-for-lean-modeling/) - Guest article by Konrad in Forbes about Financial Modeling
-<! --
+<!---
 * [The One Metric That Matters](http://leananalyticsbook.com/one-metric-that-matters/) - A discussion of possible OMTM's based on different products and businesses.
 * [How Google Sets Goals - OKRs (Video)](https://youtu.be/mJB83EZtAjc) - 20 minutes video by Rick Klau (Google Ventures Partner) that explains how the company uses Objectives and Key Results to set goals and measure performance
 
