@@ -1,0 +1,1 @@
+https://github.com/idrmiller/PDM7/blob/master/slides/Class%2012%20-%20FInancial%20Modeling%20with%20Konrad%20Waliszewski.pdf
