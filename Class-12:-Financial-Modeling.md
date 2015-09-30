@@ -15,7 +15,8 @@
   * Test multiple scenarios: how do the best and worst case scenarios effect how you think about your product? Does anything change in terms of what metrics matter the most?
 
 ###Reading
-* [Startups, Throw Out Your Financial Models: The Argument For Lean Modeling](http://www.forbes.com/sites/jjcolao/2013/02/21/startups-throw-out-your-financial-models-the-argument-for-lean-modeling/) - Guest article by Konrad in Forbes about Financial Modeling
+* [Startups, Throw Out Your Financial Models: The Argument For Lean Modeling](http://www.forbes.com/sites/jjcolao/2013/02/21/startups-throw-out-your-financial-models-the-argument-for-lean-modeling/) - Guest article by Konrad in Forbes about Financial Modeling.
+
 <!---
 * [The One Metric That Matters](http://leananalyticsbook.com/one-metric-that-matters/) - A discussion of possible OMTM's based on different products and businesses.
 * [How Google Sets Goals - OKRs (Video)](https://youtu.be/mJB83EZtAjc) - 20 minutes video by Rick Klau (Google Ventures Partner) that explains how the company uses Objectives and Key Results to set goals and measure performance
@@ -28,6 +29,4 @@
 | |Quotes by Industry Influencers  |
 ---|---
 ![Image of Ian McAllister](https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ2d3QpIJE_526eI0EzGhvhOirSt6P42KBfDW4ScE2-D7o17C6c_h2fVT0) | _“If we have data, let’s look at data. If all we have are opinions, let’s go with mine.” </br> **― Jim Barksdale, CEO Netscape**_ 
-
-
 -->
