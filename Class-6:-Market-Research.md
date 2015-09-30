@@ -9,7 +9,7 @@
 ###Homework
 * Conduct a competitive analysis for your product
   * Use SWOT or Competition Analysis spreadsheet to assess competition and strengths of your product/business
-* Size the market of your product
+  * Size the market of your product
   * Conduct a simple analysis of the size of the market for your product
 
 <!---
