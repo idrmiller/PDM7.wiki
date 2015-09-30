@@ -6,8 +6,6 @@
 ###Class Slides
 * [Class Slides](https://github.com/idrmiller/PDM7/blob/master/slides/Class%2012%20-%20FInancial%20Modeling%20with%20Konrad%20Waliszewski.pdf)
 
-
-
 ###Homework
 * Start putting together your basic financial model:
   * Clearly highlight assumptions vs calculated fields vs known facts
@@ -16,6 +14,7 @@
 
 ###Reading
 * [Startups, Throw Out Your Financial Models: The Argument For Lean Modeling](http://www.forbes.com/sites/jjcolao/2013/02/21/startups-throw-out-your-financial-models-the-argument-for-lean-modeling/) - Guest article by Konrad in Forbes about Financial Modeling.
+* [Konrad's World Venture Project](http://worldventureproject.com/) - Konrad's Travel Blog
 
 <!---
 * [The One Metric That Matters](http://leananalyticsbook.com/one-metric-that-matters/) - A discussion of possible OMTM's based on different products and businesses.
