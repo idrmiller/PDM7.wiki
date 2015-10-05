@@ -12,6 +12,7 @@
 * [Product Roadmap by Mind the product](http://www.mindtheproduct.com/2013/06/ask-a-product-manager-effective-product-roadmaps/)
 * [Types of Roadmaps](http://www.mii.lt/files/product_roadmap_white_paper.pdf)
 * [Good Read on Product Roadmaps](http://www.svpg.com/product-roadmaps/)
+* [HOW PANDORA'S 40 ENGINEERS NABBED 70 MILLION MONTHLY USERS](http://www.fastcompany.com/3026201/lessons-learned/how-pandoras-40-engineers-nabbed-70-million-monthly-users)
 
 </br>
 
