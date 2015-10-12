@@ -29,10 +29,12 @@ _[David R. Miller] (https://www.linkedin.com/in/drmiller80)_ <br>
 * [Class 8: Features and User Stories](https://github.com/idrmiller/PDM7/wiki/Class-8:-Features-and-User-Stories)
 * [Class 9: Wireframes and Story Boards](https://github.com/idrmiller/PDM7/wiki/Class-9---Wireframes-and-Story-Boards)
 * [Mid-Term Presentations](https://github.com/idrmiller/PDM7/wiki/4.-Mid-Term-Presentations)
-*[Class 10: Metrics]
-*[Class 11: Technology for PM's]
-*[Class 12: Financial Models]
-*[Class 13: Product Roadmaps](https://github.com/idrmiller/PDM7/wiki/Class-13:-Product-Roadmaps)
+* [Class 10: Metrics]
+* [Class 11: Technology for PM's]
+* [Class 12: Financial Models]Guest Lecturer
+* [Class 13: Product Roadmaps](https://github.com/idrmiller/PDM7/wiki/Class-13:-Product-Roadmaps)
+* [Class 14: UX and PM's]()Guest Lecturer
+
 
 
 ### Welcome to Product Management 10-Week Course
