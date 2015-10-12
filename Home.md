@@ -31,7 +31,7 @@ _[David R. Miller] (https://www.linkedin.com/in/drmiller80)_ <br>
 * [Mid-Term Presentations](https://github.com/idrmiller/PDM7/wiki/4.-Mid-Term-Presentations)
 * [Class 10: Metrics]
 * [Class 11: Technology for PM's]
-* [Class 12: Financial Models]Guest Lecturer
+* [Class 12: Financial Models - Guest Lecturer](https://github.com/idrmiller/PDM7/wiki/Class-12:-Financial-Modeling)
 * [Class 13: Product Roadmaps](https://github.com/idrmiller/PDM7/wiki/Class-13:-Product-Roadmaps)
 * [Class 14: UX and PM's]()Guest Lecturer
 
