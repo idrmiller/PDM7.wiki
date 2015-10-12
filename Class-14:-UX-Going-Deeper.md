@@ -1,4 +1,9 @@
-##Class 14: UX Going Deeper 
+##Class 14: UX Going Deeper
+###Guest Lecturer:
+* ￼[Bensonn Anspach](https://www.linkedin.com/in/bensonn)
+* Senior UX Designer
+
+###Topics Covered
 * UX Principles
 * Problem Solving through UX
 
