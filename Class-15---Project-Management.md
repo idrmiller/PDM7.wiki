@@ -24,7 +24,6 @@
 * [Basecamp](http://www.basecamp.com) - Another project management tool made by 37Signals, integrates with other tools for development and collaboration.
 * [Asana](http://www.asana.com) - Developed by Dustin Moskovitz (co-founder for Facebook), based on how they used to manage projects.
 
--->
 | |Quotes by Industry Influencers  |
 ---|---
 ![Image of Peter Drucker](http://s3.amazonaws.com/production.mediajoint.prx.org/public/piece_images/184415/Drucker_with_glasses_square.jpg) | _“Nothing is less productive than to make more efficient what should not be done at all.” </br> **― Peter Drucker**_ 
