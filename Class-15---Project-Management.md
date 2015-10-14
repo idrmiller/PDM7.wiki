@@ -1,0 +1,1 @@
+https://github.com/idrmiller/PDM7/blob/master/slides/Class%2015%20-%20Project%20Management.pptx
